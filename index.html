@@ -345,14 +345,33 @@
             box-shadow: var(--shadow-md);
         }
 
-        .project-image-placeholder {
-            height: 180px;
-            background-color: var(--purple-light);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--purple-primary);
-        }
+        .project-image {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    border-radius: 15px 15px 0 0;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+
+}
+.project-image {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    border-radius: 15px 15px 0 0;
+    box-shadow: 0 8px 20px rgba(139, 92, 246, 0.25);
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.05);
+}
+        
 
         .project-info {
             padding: 25px;
@@ -514,7 +533,7 @@ Bienvenido/a a mi espacio, donde comparto parte de mi recorrido y los proyectos 
                 <!-- COMENTARIO: Aquí podrías poner una foto tuya. He dejado un placeholder -->
                <div class="about-image">
    <div class="about-image">
-    <img src="foto-flor.jpg" alt="Florencia Moyano">
+    <img src="img-florcis.jpg" alt="Florencia Moyano">
 </div>
 </div>
             </div>
@@ -561,64 +580,38 @@ Bienvenido/a a mi espacio, donde comparto parte de mi recorrido y los proyectos 
             <p class="subtitle">Una selección de mis trabajos académicos y personales más destacados.</p>
             
             <div class="projects-grid">
-                <!-- PROYECTO 1 -->
-                <div class="project-card">
-                    <!-- COMENTARIO: Placeholder para captura del proyecto -->
-                    <div class="project-image-placeholder">
-                        <i class='bx bx-code-alt' style="font-size: 4rem;"></i>
-                    </div>
-                    <div class="project-info">
-                        <h3>TP Final - E-commerce</h3>
-                        <p>Plataforma de comercio electrónico Full Stack con panel de administración y pasarela de pagos.</p>
-                        <div class="project-tags">
-                            <span class="tag">React</span>
-                            <span class="tag">Node.js</span>
-                            <span class="tag">PostgreSQL</span>
-                        </div>
-                        <div class="project-links">
-                            <!-- COMENTARIO: Links reales -->
-                            <a href="#" target="_blank" class="btn btn-outline">Repo <i class='bx bxl-github'></i></a>
-                            <a href="#" target="_blank" class="btn">Demo <i class='bx bx-link-external'></i></a>
-                        </div>
-                    </div>
-                </div>
+             <!-- PROYECTO 1 - BIBLIOTECA VIRTUAL -->
+<div class="project-card">
+    <div class="project-image">
+    <img src="img-biblioteca-vitual - copia.png" alt="Biblioteca Virtual">
+</div>
 
-                <!-- PROYECTO 2 -->
-                <div class="project-card">
-                    <div class="project-image-placeholder">
-                        <i class='bx bx-cloud-light' style="font-size: 4rem;"></i>
-                    </div>
-                    <div class="project-info">
-                        <h3>App de Clima</h3>
-                        <p>Aplicación frontend que consume una API pública para mostrar el clima actual por ciudad.</p>
-                        <div class="project-tags">
-                            <span class="tag">JavaScript</span>
-                            <span class="tag">API Rest</span>
-                            <span class="tag">CSS3</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#" target="_blank" class="btn btn-outline">Repo <i class='bx bxl-github'></i></a>
-                            <a href="#" target="_blank" class="btn">Demo <i class='bx bx-link-external'></i></a>
-                        </div>
-                    </div>
-                </div>
+    <div class="project-info">
+        <h3>Biblioteca Virtual</h3>
 
-                <!-- PROYECTO 3 -->
-                <div class="project-card">
-                    <div class="project-image-placeholder">
-                        <i class='bx bx-task' style="font-size: 4rem;"></i>
-                    </div>
-                    <div class="project-info">
-                        <h3>To-Do List</h3>
-                        <p>Un clásico gestor de tareas pendientes para practicar la gestión del estado en el frontend.</p>
-                        <div class="project-tags">
-                            <span class="tag">HTML5</span>
-                            <span class="tag">JavaScript</span>
-                            <span class="tag">LocalStorage</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#" target="_blank" class="btn btn-outline">Repo <i class='bx bxl-github'></i></a>
-                            <a href="#" target="_blank" class="btn">Demo <i class='bx bx-link-external'></i></a>
+        <p>
+            Biblioteca virtual desarrollada con HTML, CSS y JavaScript.
+            Permite explorar libros, gestionar usuarios, préstamos y
+            personalizar la experiencia de lectura.
+        </p>
+
+        <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+        </div>
+
+        <div class="project-links">
+            <a href="https://github.com/Flormoyano06/historias-de-usuarios-clases-prueba-2.0" target="_blank" class="btn btn-outline">
+                Repo <i class='bx bxl-github'></i>
+            </a>
+
+            <a href="https://github.com/Flormoyano06/historias-de-usuarios-clases-prueba-2.0" target="_blank" class="btn">
+                Ver Proyecto <i class='bx bx-link-external'></i>
+            </a>
+        </div>
+    </div>
+</div>
                         </div>
                     </div>
                 </div>
